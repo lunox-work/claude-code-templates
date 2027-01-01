@@ -38,6 +38,6 @@
     "@resvg/resvg-js": "^2.6.2",
     "geist": "^1.7.2",
     "satori": "^0.47.1",
-    "vibegarden": "^0.6.22"
+    "vibegarden": "^0.6.24"
   }
 }
