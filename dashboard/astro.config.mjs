@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import cloudflare from '@astrojs/cloudflare';
 import tailwindcss from '@tailwindcss/vite';
+import vibegarden from 'vibegarden/vite';
 
 export default defineConfig({
   site: 'https://www.aitmpl.com',
@@ -11,6 +12,7 @@ export default defineConfig({
   vite: {
     plugins: [
       tailwindcss(),
+      vibegarden(),
       {
         name: 'cloudflare-react-dom-server',
         config(_config, { command }) {
